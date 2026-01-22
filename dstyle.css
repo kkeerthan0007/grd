@@ -1,0 +1,72 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Navbar layout */
+.navbar {
+  display: grid;
+  grid-template-columns: 200px 1fr;
+  background-color: #333;
+  color: white;
+  padding: 0 20px;
+  align-items: center;
+}
+
+/* Logo */
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+/* Menu */
+.menu {
+  display: grid;
+  grid-template-columns: repeat(4, auto);
+  list-style: none;
+  justify-content: end;
+  gap: 30px;
+}
+
+/* Menu links */
+.menu li a {
+  text-decoration: none;
+  color: white;
+  padding: 15px 10px;
+  display: block;
+}
+
+/* Dropdown container */
+.dropdown {
+  position: relative;
+}
+
+/* Dropdown menu */
+.dropdown-menu {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background-color: #444;
+  list-style: none;
+  min-width: 180px;
+
+  display: grid;
+  grid-template-rows: repeat(3, auto);
+}
+
+/* Dropdown links */
+.dropdown-menu li a {
+  padding: 12px;
+}
+
+/* Hover effects */
+.menu li a:hover {
+  background-color: #555;
+}
+
+.dropdown:hover .dropdown-menu {
+  display: grid;
+}

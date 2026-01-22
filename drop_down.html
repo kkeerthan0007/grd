@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>CSS Grid Navbar with Dropdown</title>
+
+<style>
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+.navbar {
+  display: grid;
+  grid-template-columns: 200px 1fr;
+  background-color: #333;
+  padding: 0 20px;
+  align-items: center;
+}
+
+
+.logo {
+  color: white;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+
+.menu {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(4, auto);
+  justify-content: end;
+  gap: 30px;
+}
+
+
+.menu li a {
+  color: white;
+  text-decoration: none;
+  padding: 15px 10px;
+  display: block;
+}
+
+
+.dropdown {
+  position: relative;
+}
+
+
+.dropdown-menu {
+  display: none;                 /* ✅ ONLY none here */
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background-color: #444;
+  min-width: 180px;
+  list-style: none;
+
+  grid-template-rows: repeat(3, auto);
+}
+
+.dropdown:hover .dropdown-menu {
+  display: grid;                 /* ✅ becomes grid on hover */
+}
+
+.dropdown-menu li a {
+  padding: 12px;
+  color: white;
+}
+
+
+.menu li a:hover {
+  background-color: #555;
+}
+
+.dropdown-menu li a:hover {
+  background-color: #666;
+}
+</style>
+
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="logo">MySite</div>
+
+  <ul class="menu">
+    <li><a href="#">Home</a></li>
+
+    <li class="dropdown">
+      <a href="#">Services</a>
+      <ul class="dropdown-menu">
+        <li><a href="#">Web Design</a></li>
+        <li><a href="#">Development</a></li>
+        <li><a href="#">SEO</a></li>
+      </ul>
+    </li>
+
+    <li class="dropdown">
+      <a href="#">Courses</a>
+      <ul class="dropdown-menu">
+        <li><a href="#">C Programming</a></li>
+        <li><a href="#">Java</a></li>
+        <li><a href="#">Python</a></li>
+      </ul>
+    </li>
+
+    <li><a href="#">Contact</a></li>
+  </ul>
+</nav>
+
+</body>
+</html>
