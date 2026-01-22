@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    .tip {
+  position: relative;
+  display: inline-grid;
+}
+
+.text {
+  display: none;
+  position: absolute;
+  top: 120%;
+  background: black;
+  color: white;
+  padding: 5px;
+}
+
+.tip:hover .text {
+  display: block;
+}
+
+</style>
+<body>
+    <div class="tip">
+  Hover me
+  <span class="text">This is a tooltip</span>
+</div>
+
+
+
+</body>
+</html>

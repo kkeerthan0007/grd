@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+.tabs {
+  width: 500px;
+  display: grid;
+  gap: 10px;
+}
+
+input {
+  display: none;
+}
+
+.labels {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+}
+
+label {
+  padding: 10px;
+  background: #333;
+  color: white;
+  text-align: center;
+  cursor: pointer;
+}
+
+.content {
+  display: none;
+  padding: 15px;
+  background: white;
+}
+
+#t1:checked ~ .c1,
+#t2:checked ~ .c2,
+#t3:checked ~ .c3 {
+  display: block;
+}
+
+
+</style>
+<body>
+
+<div class="tabs">
+  <input type="radio" name="tab" id="t1" checked>
+  <input type="radio" name="tab" id="t2">
+  <input type="radio" name="tab" id="t3">
+
+  <div class="labels">
+    <label for="t1">Overview</label>
+    <label for="t2">Syllabus</label>
+    <label for="t3">Reviews</label>
+  </div>
+
+  <div class="content c1">Course overview content</div>
+  <div class="content c2">Syllabus content</div>
+  <div class="content c3">Reviews content</div>
+</div>
+
+
+    
+</body>
+</html>
